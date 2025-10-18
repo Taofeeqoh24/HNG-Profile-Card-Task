@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HNG Profile Card Task</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <article class="container" data-testid="test-profile-card">
+      <div class="avatar-section">
+        <figure class="avatar" data-testid="test-user-avatar">
+          <img src="./images/Taofeeqoh.jpg" alt="User Image">
+        </figure>
+
+        <div class="avatar-name">
+          <h2 id="profileName" data-testid="test-user-name" aria-label="User Name">
+            Mobolaji Taofeeqoh
+          </h2>
+
+          <p id="profileBio" data-testid="test-user-bio" aria-label="User Bio">
+            I am a Frontend Developer, I create Modern user-centered web technologies using HTML, CSS, JS & React
+          </p>
+
+          <section class="hobbies-section" aria-label="User Hobbies">
+            Hobbies:
+            <ul class="hobbies-list" data-testid="test-user-hobbies">
+              <li>Coding</li>
+              <li>Research</li>
+          </section>
+
+          <section class="dislikes-section" aria-label="User Dislikes">
+            Dislikes:
+            <ul class="dislikes-list" data-testid="test-user-dislikes">
+              <li>Horror</li>
+              <li>Cheating</li>
+          </section>
+
+          <ul class="social-links" data-testid="test-user-social-links">
+              <li data-testid="test-user-social-GitHub">
+                <a href="https://github.com/Taofeeqoh24" target="_blank" rel="noopener noreferrer" aria-label="Github Profile Link">
+                  <img src="./images/github.png" alt="Github Icon" width="20"/>
+                </a>
+              </li>
+              <li data-testid="test-user-social-LinkedIn">
+                <a href="https://www.linkedin.com/in/mobolajitaofeeqoh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile Link">
+                  <img src="./images/linkedin.png" alt="LinkedIn Icon" width="20" />
+                </a>
+              </li>
+          </ul>
+        </div>
+
+        <p id="time" data-testid="test-user-time" aria-label="Current Time">
+            Current Time(ms): <span id="currentTime"></span>
+        </p>
+
+      </div>        
+
+    </article>
+
+    <script src="script.js"></script>
+  </body>
+</html>
