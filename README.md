@@ -1,16 +1,21 @@
-# HNG Frontend Track, Stage 0 Task Solution
+# HNG Frontend Track, Stage 0 and 1 Task Solution
 
-This ia a simple static portfolio/site containing `index.html`, `styles.css`, `script.js`, and an `images/` folder.
+This ia a simple static portfolio/site containing `index.html`, `styles.css`, `script.js`, and an `images/` folder. The project includes an index page plus additional pages and assets.
 
 ## Overview
 
-This repository is a small front-end project (static HTML/CSS/JS). It's intended to be opened locally in a browser for preview and development.
+This repository is a small front-end project (static HTML/CSS/JS). It was created as part of the HNG task and includes a profile card, styles, and small interactive behavior..
 
 ## Project structure
 
-- `index.html` — main HTML file
-- `styles.css` — site styles
-- `script.js` — interactive behavior
+- `index.html` — main page (profile card)
+- `about.html` — about page
+- `contact.html` — contact page
+- `styles.css` — main stylesheet
+- `about.css` — styles specific to about page
+- `contact.css` — styles specific to contact page
+- `script.js` — site Js Interaction for index
+- `contact.js` — site Js Interaction for contact page for validations
 - `images/` — project images (avatars, icons, etc.)
 
 ## Prerequisites

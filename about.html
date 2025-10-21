@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="about-page" data-testid="test-about-page">
+      <section class="about-page-header" aria-label="About Me Section">
+        <header data-testid="test-about-header" aria-label="Header Content">
+          <nav>
+            <ul>
+              <li><a href="index.html">My Profile</a></li>
+              <li><a href="about.html">About Me</a></li>
+              <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+          </nav>
+        </header>
+        <div class="about-header">
+          <figure class="avatar" data-testid="test-user-avatar">
+            <img src="./images/Taofeeqoh.jpg" alt="User Image" />
+          </figure>
+
+          <p id="about-header-text">
+            Hello! I'm <br><span>Mobolaji <br> Taofeeqoh</span> 
+          </p>
+        </div>
+      </section>
+
+      <section class="about-bio" data-testid="test-about-bio" aria-label="My Bio Section">
+        <h2>My Bio</h2>
+        <p id="about-bio-text">
+          Hello! I'm Mobolaji Taofeeqoh, a passionate Frontend Developer with
+          a interest in creating modern, user-centered web technologies. I
+          specialize in HTML, CSS, JavaScript, and React to build engaging and
+          responsive web applications. When I'm not coding, I enjoy
+          researching about fisheries management and technology in the
+          agricultural sector.
+        </p>
+      </section>
+
+      <section class="about-goals" data-testid="test-about-goals" aria-label="My Goals Section">
+        <h2>My Goals</h2>
+        <ul>
+          <li>Continuously improve my frontend development skills.</li>
+          <li>Contribute to open-source projects.</li>
+          <li>Build a portfolio of innovative web applications.</li>
+          <li>Stay updated with the latest web technologies and trends.</li>
+        </ul>
+      </section>
+
+      <section data-testid="test-about-confidence" aria-label="Area of Low Confidence">
+        <h2>Area of Low Confidence</h2>
+        <p id="about-confidence">
+          While I am confident in my frontend development skills, I am currently working on 
+          improving my API and databases knowledge. I aim to become proficient in handling logics and 
+          client-side technologies to become a more versatile frontend developer.
+        </p>
+      </section>
+
+      <section class="future-thoughts">
+        <section class="about-future" data-testid="test-about-future-note" aria-label="Future Notes Section">
+          <h2>Future Notes</h2>
+          <p>
+            Looking forward to use my frontend skills in the Agricultural Sector providing
+            solutions to problems in the sector.
+          </p>
+        </section>
+
+        <section class="about-thoughts" data-testid="test-about-extra" aria-label="Extra thoughts Section">
+          <h2>Extra Thoughts</h2>
+          <p>
+            With continuous learning and practice, i am going to be successful in the ever-evolving 
+            field of web development. 
+          </p>
+        </section>
+      </section>
+      <footer>
+        &copy;HNG Stage 1 Task by Mobolaji Taofeeqoh
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,8 +1,8 @@
 const CurrentTime = document.getElementById("currentTime");
 
 function updateTime() {
-    // Display current time in milliseconds (Date.now())
-    CurrentTime.textContent = Date.now();
+  // Display current time in milliseconds (Date.now())
+  CurrentTime.textContent = Date.now();
 }
 
 updateTime();
